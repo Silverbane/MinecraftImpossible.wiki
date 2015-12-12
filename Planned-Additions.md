@@ -36,3 +36,4 @@
 
 ## Mine
 Add the mine using notes in text message to Nick details could be laid out here.
+[See Mining Wiki](https://github.com/Silverbane/MinecraftImpossible/wiki/Mining)
