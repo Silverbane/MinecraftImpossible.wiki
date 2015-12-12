@@ -34,3 +34,5 @@
 - make sure defaults are set just in case they don’t select something.
 - change difficulty to also change difficulty in minecraft
 
+## Mine
+Add the mine using notes in text message to Nick details could be laid out here.
