@@ -3,6 +3,7 @@ Here is a list of all the attackable blocks by mobs and their corresponding hit 
 Attackable blocks:
 
 | Item Name | HP |
+| --- | --- |
 | DIRT | 10 |
 | SNOW | 30 |
 | SNOW_BLOCK | 30 |
