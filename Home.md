@@ -1,10 +1,6 @@
-Welcome to the MinecraftImpossible wiki!
+# SilverSky Entertainment Presents
 
-# SilverSky Entertainment
-# Presents
-
-## Minecraft Impossible
-## PVP/PVE Enhanced Minecraft Survival Experience
+## Minecraft Impossible a PVP/PVE Enhanced Minecraft Survival Experience
 ### Tutorial: https://www.youtube.com/watch?v=ZTDRX-XowPU
 ### Alpha 2.0 Download: https://github.com/Silverbane/MinecraftImpossible
 
