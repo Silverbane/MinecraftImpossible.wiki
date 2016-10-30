@@ -9,7 +9,7 @@ To Run the server locally follow these steps:
 * Type in CMD: java -jar spigot_server.jar
 * Keep CMD open and the server should now be running. (you can type commands such as: op playname , in CMD)
 * Open Minecraft run 1.8.9 vanilla minecraft.
-* Direct Connect to Multiplayer server and use the address you got from ipconfig along with this port number 26365. (example: 192.168.2.3:26365)
+* Direct Connect to Multiplayer server and use the address you got from ipconfig along with this port number 26365. (example: 192.168.2.3)
 * You should be able to connect. To have others connect to your server just replace the IP you got from ipconfig with your actual ip for your internet which can be found at sites like this. https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=my%20ip
 * You may have to edit your firewall settings in order for outside people to connect.
 
