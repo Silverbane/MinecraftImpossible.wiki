@@ -44,27 +44,5 @@ Minecraft Impossible has a unique system for fighting other teams. It is built o
 * mob-spawning deny
 
 ## The Particulars
-Attacking a Flag Distance Check(distance you must be from a command block before activating the attack feature to capture.)
-From your location it checks 
-* +5y
-Pattern Starts:
-* +1x
-* +1z
-* -1x
-* -1z
-* +1x
-* +1z
-* -1x
-* -1z
-* +1x
-* +1z
-* -1x
-* -1z
-* +1x
-* +1z
-* -1x
-* -1z
-* +1x
-* +1z
-* -1x
-* +4x,-1y,-5z (REPEAT Pattern 10 times)
+### Attacking a Flag Distance Check:
+* This is the distance you must be from a command block before activating the attack feature to capture. From your location it checks starting 5 blocks above you it spirals out in a +2x +2z block spiral. It then will move down and do a spiral check again all the way down until it hits 5 blocks below you.
