@@ -7,6 +7,7 @@ To Run the server locally follow these steps:
 * Document the IPv4 Address (example 192.168.2.3)
 * Browse in CMD to your SpigotServer folder. (example cd SpigotServer)
 * Type in CMD: java -jar spigot_server.jar
+* More Advanced Launch: java -Xms2048 -Xmx8192 -d64 -o true -jar spigot_server.jar (server with 2gb to 8gb using 64bit Java and Online authenticated access only.
 * Keep CMD open and the server should now be running. (you can type commands such as: op playname , in CMD)
 * Open Minecraft run 1.8.9 vanilla minecraft.
 * Direct Connect to Multiplayer server and use the address you got from ipconfig. (example: 192.168.2.3)
