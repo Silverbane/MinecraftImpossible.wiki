@@ -9,6 +9,9 @@
 ### Enhanced Survival
 You are no longer safe anywhere. The hordes will dig to you they will find you and they will swarm to you bringing along a few bosses. Exploration is more important than ever since strip mining is no longer an option. The deeper your explore the harder it becomes to survive. Expect features that will test your abilities to their fullest. Do not expect to survive until you become an expert. Beware of the night, you will have never experienced anything quite like it. Farming, herding, and mining have all been given certain features that will enhance your true survival experience. There is a scoreboard that keeps track of your team's exploits and that will determine a winner through PVP and PVE.
 
+### Mob Towns
+The mobs in this world don't just randomly spawn they also will attack you in waves. This is due to a very intricate mob town system that creates random towns around your base when enemy scouts find you. These mob towns have a population and when they become to big will assault your base. If you destroy the base and are able to kill all the mobs and bring the population down to 0 you will protect yourself from mob assaults from that town.
+
 ### Technology
 Minecraft allows for the creation of spectacular buildings. Keeping this in mind we created a system that promotes the creation of a realm where buildings play a deeper role than just bricks and mortar. After you discover a technology you will unlock a building which when built and activated provides you with new and amazing abilities.
 
